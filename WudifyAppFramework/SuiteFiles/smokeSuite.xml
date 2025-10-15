@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SmokeSuite" parallel="tests" thread-count="3">
+	<test name="SmokeTest1">
+		<classes>
+			<class name="com.ecommerce.buyer.ViewFAQTest" />
+		</classes>
+	</test> <!--
+	Test -->
+	<test name="SmokeTest2">
+		<classes>
+			<class name="com.ecommerce.buyer.ViewTermsAndConditionsTest" />
+		</classes>
+	</test>
+	<test name="SmokeTest3">
+		<classes>
+			<class name="com.ecommerce.buyer.VerifyLogoutTest" />
+		</classes>
+	</test>
+</suite> <!--
+Suite -->
